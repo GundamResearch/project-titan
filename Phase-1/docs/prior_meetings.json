@@ -1,0 +1,50 @@
+{
+  "BatesGait08": {
+    "key": "BatesGait08",
+    "author": "Bates, K. T.",
+    "authors": [
+      [
+        "Bates",
+        "Karl T."
+      ]
+    ],
+    "date": "2008",
+    "year": "2008",
+    "cite": "Bates 2008",
+    "sig": "Bates",
+    "title": "Reconstructing the locomotor biology of Acrocanthosaurus atokensis (Dinosauria: Theropoda) [abstract]",
+    "journal": "Palaeontological Association, 52nd Annual Meeting, Glasgow, Abstracts, p. 42",
+    "volume": "",
+    "pages": "42",
+    "doi": "",
+    "url": "https://palass.org/sites/default/files/media/annual_meetings/2008/annual_meeting_2008_abstracts.pdf#page=42",
+    "metadata": "docs/prior_meetings.json",
+    "original_sha256": "960976d92a12cf10215e7388742bae26e83bc2467c3060eb4431316cb14b6d28",
+    "retrieved_utc": "2026-12-18T00:59:34.877568+00:00",
+    "pdf_page": 42
+  },
+  "BatesGait09": {
+    "key": "BatesGait09",
+    "author": "Bates, K.",
+    "authors": [
+      [
+        "Bates",
+        "Karl"
+      ]
+    ],
+    "date": "2009",
+    "year": "2009",
+    "cite": "Bates 2009",
+    "sig": "Bates",
+    "title": "Predicting speed, gait and metabolic cost of locomotion in the large predatory dinosaur Acrocanthosaurus using evolutionary robotics [abstract]",
+    "journal": "Journal of Vertebrate Paleontology",
+    "volume": "29 (3, Suppl.)",
+    "pages": "59A",
+    "doi": "",
+    "url": "https://vertpaleo.org/wp-content/uploads/2021/03/SVP09AbstractsFULL_WEB.pdf#page=61",
+    "metadata": "docs/prior_meetings.json",
+    "original_sha256": "437d45b5b6ce75e6ae2d9dc555a535b67a71a37e5d4e798bcbc5573bf70889a6",
+    "retrieved_utc": "2026-12-18T00:59:34.481509+00:00",
+    "pdf_page": 61
+  }
+}

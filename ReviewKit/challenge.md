@@ -1,0 +1,7 @@
+# Second-stage numerical challenge
+
+Written locally after inspecting all 15 first-stage variants, before computing the combined corners. This is an exploratory out-of-combination test. The original skeleton, operators, numerical routines and base data are shared. No measurement is held out. No independent registration is claimed.
+
+At 90/87, 10 of 49 positions retained more than 5% signed margin for both orders, both refits, three grids and all ten intact one-change or load/budget scenarios (including the reference). Challenge only these ten selected positions. Use all combinations of pivot on either block, bone compliance halved or doubled, same per-gap or original pooled allocation, reference or native moment fields, and multiplying tall moments by 0.98 or 1.02 after selecting the field. This gives 32 corners. The shifted common field is no longer an equal load. No optimization after perturbing. Same nominal 2% scale. Apply simultaneously to all posts when changing compliance.
+
+Provisional prediction: at least one selected position retains the directional reversal across all 32 corners and all six fit-grid combinations, but not all ten positions do. Require strict signs, positive tension and positive definite end tangent. Count a numerical failure as unresolved. Verify every equilibrium with the chord solver. Keep the failed prediction if applicable. Do not extrapolate to unsampled positions or to a continuous uncertainty box.

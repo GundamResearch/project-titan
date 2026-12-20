@@ -1,0 +1,11 @@
+# Can the attachment exchange survive a placement error with changing cable directions?
+
+Local predictions after the linear translation tests and the selected unshifted finite rotations, before solving any new translated finite-rotation case. No independent fossils enter. We test a previously uncomputed interaction, on the same geometry. This is not a registered prediction on animal biology.
+
+Use native heavy loading, free entry, elastic posterior links with locked internal sacral rotations and all nine shares. Retain the descending route and each form's linear allocation of the total dorsal budget, S102. Move both forms by the same amount with the joint halfway, S103. Keep all other dimensions, local responses, volumes and applied moments fixed. Update the chord forces and rotations as in S104. Use both refits and all three meshes. Let Δ equal twice the short form's stored energy less twice the tall form's. Score reversals as Δ positive at (90,d) AND Δ negative at (d,90). The first coordinate is sacral. The following scores use 2% of assigned moments.
+
+* J1. The exchange remains a reversal for d = 89 at all nine offsets with each component in {−1,0,1} mm. It also remains a reversal for d = 88 at the 25 offsets obtained by adding ±3 mm to each component's set.
+* J2. For d = 87 the linear margin is as small as 0.040 J near a corner. The finite-rotation calculation may cost a comparable margin. I predict that at least one of the 49 offsets, adding ±(1000/134.34) mm to each set, loses the reversal in at least one of the six fits and grids.
+* J3. For d = 89, x = 0 and y = −3 mm, I expect both orders to favor the tall form in both refits and on all meshes. The smallest linear margin at that offset is only 0.0108 J.
+
+A requested stable solution that fails an admissibility or numerical test is unresolved and does not confirm a prediction. For all configurations inspect positive cable tensions, a positive local tangent on the sampled solution branch and the uncondensed equilibrium equations. Repeat using a second formulation in chord tensions, directions and joint rotations, in physical units. Other offsets, load scaling through 10%, numerical boundary searches and any follow-up after inspection are exploratory. A sampled nonlinear test cannot replace the continuum test in the linear problem.

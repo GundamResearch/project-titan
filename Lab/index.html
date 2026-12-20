@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PROJECT TITAN · The Mountain on Its Back</title>
+<meta name="description" content="Did the tall back of Acrocanthosaurus pay for itself? Explore four 3D models and 4,410 paired experiments with Codex and Astra 6.3 Persistent.">
+
+<link rel="stylesheet" href="style.css"><link rel="icon" href="data:,"></head>
+<body><header><nav><a class="brand" href="#top"><span aria-hidden="true">▂▄▆█▇▅▃</span> PROJECT TITAN</a><div><a href="#findings">Findings</a><a href="#models">3D atlas</a><a href="#lab">Experiments</a><a href="#astra">Astra 6.3</a><a href="#data">Data</a></div></nav></header>
+<main id="top">
+<section class="hero"><div class="wrap opening">
+<div><small>Computational paleobiology &nbsp; / &nbsp; Research brief</small>
+<h1>The Mountain<br>on Its Back</h1>
+<p>Did the towering spines of <i>Acrocanthosaurus</i> help support its body enough to justify the cost of carrying them?</p>
+<a class="primary" href="#lab">Run the experiment ↓</a> <a class="secondary" href="#models">Explore in 3D</a>
+</div>
+<figure><div class="plate"><span>Elongated neural spines</span><img id="animal" src="profile.webp" alt="Hypothetical striped Acrocanthosaurus reconstruction in right profile"></div>
+<figcaption><i>Acrocanthosaurus atokensis</i><button id="layer">Reveal anatomy</button></figcaption></figure>
+</div><div class="wrap byline">Gundam Lee <span>Research with Codex · Astra 6.3 Persistent</span><a href="#astra">Inside the investigation ↘</a></div></section>
+<section id="findings" class="wrap split"><div><small>Principal finding</small><h2>Local support came at a cost.</h2></div>
+<div><p class="lead">The high back could reduce muscle demand. In the walking model, the extra mass more than erased the savings in the trunk.</p>
+<p>In a standing simulation, higher muscle attachments cut peak extensor force from <b>205.6 to 100.0 kN</b>. Peak bending moment at an internal spine base nearly doubled, from 2.55 to 5.07 kN·m.</p>
+<p>A separate passive walking model tested 64 movement pairs. Both forms met the support criteria in 47. The comparison below keeps the reference foot-force distribution and changes the mass assumption.</p></div>
+<div><h3>Work per stride</h3><p>Tall minus short, in kilojoules of positive mechanical work. Each bar represents one feasible pair, sorted by the difference.</p>
+<label>Mass assumption<select id="mass"><option>Reconstructed masses</option><option>Equal mass</option></select></label></div>
+<div class="chart"><strong id="median"></strong><div id="bars"></div><div id="walk" aria-live="polite"></div><p id="summary"></p></div>
+</section>
+<section id="models"><div class="wrap"><small>Interactive 3D atlas</small><h2>From animal to load path</h2>
+<div class="tools"><label>Model<select id="model"><option value="axial">Axial anatomy</option><option value="animated">Whole animal · 14.4 MB</option><option value="tall">Tall spine array</option><option value="short">Short spine array</option></select></label>
+<button id="reset">Reset view</button><button id="play" hidden>Play</button><input hidden aria-label="Animation position" type="range" id="time" min="0" max="1000" value="0"></div>
+<div id="stage"><canvas id="scene" aria-label="3D model, drag to rotate and pinch to zoom"></canvas><div id="loading" role="status">Preparing model…</div></div>
+<div class="caption"><span>Drag to rotate · Scroll or pinch to zoom</span><span id="description"></span></div></div></section>
+<section id="lab" class="wrap"><small>Pelvic attachment experiment</small><h2>Swap the ends of a ligament.</h2>
+<p class="lead">A hypothetical band joins the first sacral spine (S1) to the adjacent dorsal spine (D1). Can exchanging its attachment heights reverse which back stores less elastic energy?</p>
+<div class="tools" id="params">
+<label>Height pair<select id="gap"><option value="1">90% and 89%</option><option value="2">90% and 88%</option><option value="3">90% and 87%</option></select></label>
+<label>Gravity moment<select id="force"><option value="2">2% · planned</option><option value="4">4% · exploratory</option><option value="6">6% · exploratory</option><option value="8">8% · exploratory</option><option value="10">10% · exploratory</option></select></label>
+<label>Refit<select id="fit"><option value="all">Full</option><option value="focal">D1 only</option></select></label>
+<label>Mesh<select id="mesh"><option value="1">Principal</option><option value="0">Coarser</option><option value="2">Finer</option></select></label></div>
+<div class="labgrid"><div><h3>Shift the dorsal block</h3><p id="xy"></p><div id="grid"></div><p class="legend">◆ Ranking reverses &nbsp; · &nbsp; – Tall lower twice &nbsp; · &nbsp; + Short lower twice</p><button id="down">Down 3 mm from origin</button> <button id="zero">Center</button></div>
+<div aria-live="polite"><h3 id="result">Reading equilibrium solutions…</h3><div id="readout"></div><p id="count"></p><a href="exchange.csv" download>Download all 4,410 pairs ↓</a></div></div>
+<details><summary>How to interpret this experiment</summary><p>Each percentage locates an attachment along its own spine. The map samples seven offsets per axis in millimeters, with positive x to the right and positive y upward. Tiles are equally spaced for selection. No interpolation is applied. The joint center moves half as far as the dorsal block.</p><p>Internal sacral joints are fixed. The entry rotates freely with two elastic posterior links. At nine shared posts, neighboring bands can exert opposing moments. The remaining route descends toward 10% height. Each form receives the same dorsal material budget, allocated at its own linear optimum. Loads scale with each form’s gravity moments and stay constant during translation. Only 2% was planned. The other four loads are exploratory.</p><p>Change = 100 × (tall energy / short energy − 1). Lower stored energy under these conditions does not establish metabolic savings. All trials reuse one reconstructed geometry.</p></details>
+</section>
+<section id="astra"><div class="wrap split"><div><small>Codex · Astra 6.3 Persistent</small><h2>One pixel changed the answer.</h2><p>Gundam Lee set the question and asked the agent to seek evidence against its own predictions.</p></div>
+<div><p class="lead">Astra followed the question from the literature through 3D modeling, simulation and numerical checks. Its most useful contribution was finding a reason to doubt an early result.</p>
+<p>The original width estimate for the last dorsal spine was 14 pixels. A one-pixel sensitivity test moved the best short-to-tall elastic energy ratio from <b>0.966 to 1.049</b>, crossing the point where the two designs tie.</p>
+<p>Review exposed a cropped measurement in our workflow. After correcting it and excluding 20 merged rows, the width measured 16 pixels. The 15-pixel test was a warning about sensitivity. The reconstructed outline still cannot tell us where living tissue attached.</p>
+<h3>What survived testing?</h3><p>At 90% and 87%, swapping the ends reversed the ranking in all 294 planned comparisons and all 1,176 exploratory comparisons. At 90% and 89%, only 843 of 1,470 comparisons reversed. The size of the height difference mattered.</p>
+<details><summary>Computation and independent checks</summary><p>The Ryzen 9 9950X handled the main numerical work. AVX-512 execution was verified in a batch of 262,144 responses. CPU and RTX 5090 replays each covered 324 tables with 24,059,992 entries. In a separate large screen using prepared responses, the CPU took 1.746 s and CUDA took 0.111 s. That timing excludes preparation and applies only to that screen.</p></details></div></div></section>
+<section class="wrap split" id="data"><div><small>Evidence &amp; provenance</small><h2>Inspect the record</h2><p>Independent computational study. Not peer reviewed. No institutional endorsement is implied.</p></div><div>
+<h3>Where the evidence stops</h3><p>We could not verify a continuous original 3D series spanning the dorsal vertebrae and sacrum. The model supports a possible mechanical role. It cannot establish specialization in the living animal, its gait or its metabolic cost.</p>
+<p><a href="standing.csv" download>Standing CSV</a> · <a href="walking.csv" download>Walking CSV</a> · <a href="exchange.csv" download>Exchange CSV</a> · <a href="https://github.com/GundamResearch/project-titan">Site source ↗</a></p>
+<p>Geometry adapts Matthew Dempsey’s <a href="https://doi.org/10.6084/m9.figshare.27283401.v2">Dinosaur Convex Hull Volumes v2</a> and supplementary figure S1C and tables from <a href="https://doi.org/10.1111/brv.70026">Dempsey, Cross, Maidment, Hutchinson &amp; Bates (2025)</a>, under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. We reoriented and expanded hulls, refit outlines, and added illustrative skin, motion, anatomical proxies and experimental posts.</p>
+<a href="three-license.txt">Three.js license</a> · <a href="font-license.txt">Source Sans 3 license</a></div></section>
+</main><footer class="wrap byline">PROJECT TITAN <a href="https://x.com/ligangdan2/status/2133954986975625373">Research thread on X ↗</a><a href="#top">Back to top ↑</a></footer>
+<script src="data.js"></script><script src="viewer.js" defer></script></body></html>
+

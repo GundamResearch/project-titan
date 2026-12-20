@@ -1,0 +1,49 @@
+lockfileVersion: '9.0'
+
+settings:
+  autoInstallPeers: true
+  excludeLinksFromLockfile: false
+
+importers:
+
+  .:
+    dependencies:
+      '@esbuild/win32-x64':
+        specifier: 0.25.10
+        version: 0.25.10
+      '@fontsource-variable/source-sans-3':
+        specifier: 5.2.6
+        version: 5.2.6
+      gltf-validator:
+        specifier: 2.0.0-dev.3.10
+        version: 2.0.0-dev.3.10
+      three:
+        specifier: 0.180.0
+        version: 0.180.0
+
+packages:
+
+  '@esbuild/win32-x64@0.25.10':
+    resolution: {integrity: sha512-9KpxSVFCu0iK1owoez6aC/s/EdUQLDN3adTxGCqxMVhrPDj6bt5dbrHDXUuq+Bs2vATFBBrQS5vdQ/Ed2P+nbw==}
+    engines: {node: '>=18'}
+    cpu: [x64]
+    os: [win32]
+
+  '@fontsource-variable/source-sans-3@5.2.6':
+    resolution: {integrity: sha512-bQNODN60NkMx9odF8oFyMh2blFEmuQ7VdEsPhUP+/vr99qpl7nHu/v+bZrKiBFqbSLQUiMM9kJFEX3LApR+A8g==}
+
+  gltf-validator@2.0.0-dev.3.10:
+    resolution: {integrity: sha512-odJ4k0tRkGXiDGn78yDBg+fBbAIvBnXxh3RwAta0emSxGtyagFE8B4xELB1oYe3S5RD8Ci3uZAsZaascH2LAEQ==}
+
+  three@0.180.0:
+    resolution: {integrity: sha512-o+qycAMZrh+TsE01GqWUxUIKR1AL0S8pq7zDkYOQw8GqfX8b8VoCKYUoHbhiX5j+7hr8XsuHDVU6+gkQJQKg9w==}
+
+snapshots:
+
+  '@esbuild/win32-x64@0.25.10': {}
+
+  '@fontsource-variable/source-sans-3@5.2.6': {}
+
+  gltf-validator@2.0.0-dev.3.10: {}
+
+  three@0.180.0: {}

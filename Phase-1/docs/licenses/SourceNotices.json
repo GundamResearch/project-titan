@@ -1,0 +1,39 @@
+{
+  "PMC12407065.1.xml": {
+    "work": "New perspectives on body size and shape evolution in dinosaurs",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12407065/",
+    "permissions_xml": "<permissions><copyright-statement content-type=\"article-copyright\">© 2025 The Author(s). <italic toggle=\"yes\">Biological Reviews</italic> published by John Wiley &amp; Sons Ltd on behalf of Cambridge Philosophical Society.</copyright-statement><license><ali:license_ref xmlns:ali=\"http://www.niso.org/schemas/ali/1.0/\" specific-use=\"textmining\" content-type=\"ccbylicense\">https://creativecommons.org/licenses/by/4.0/</ali:license_ref><license-p>This is an open access article under the terms of the <ext-link xmlns:xlink=\"http://www.w3.org/1999/xlink\" ext-link-type=\"uri\" xlink:href=\"https://creativecommons.org/licenses/by/4.0/\">http://creativecommons.org/licenses/by/4.0/</ext-link> License, which permits use, distribution and reproduction in any medium, provided the original work is properly cited.</license-p></license></permissions>"
+  },
+  "PMC10033513.1.xml": {
+    "work": "Decoupling body shape and mass distribution in birds and their dinosaurian ancestors",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10033513/",
+    "permissions_xml": "<permissions><copyright-statement>© The Author(s) 2023, corrected publication 2025</copyright-statement><copyright-year>2023</copyright-year><license><ali:license_ref xmlns:ali=\"http://www.niso.org/schemas/ali/1.0/\" specific-use=\"textmining\" content-type=\"ccbylicense\">https://creativecommons.org/licenses/by/4.0/</ali:license_ref><license-p><bold>Open Access</bold> This article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons licence, and indicate if changes were made. The images or other third party material in this article are included in the article's Creative Commons licence, unless indicated otherwise in a credit line to the material. If material is not included in the article's Creative Commons licence and your intended use is not permitted by statutory regulation or exceeds the permitted use, you will need to obtain permission directly from the copyright holder. To view a copy of this licence, visit <ext-link xmlns:xlink=\"http://www.w3.org/1999/xlink\" ext-link-type=\"uri\" xlink:href=\"https://creativecommons.org/licenses/by/4.0/\">http://creativecommons.org/licenses/by/4.0/</ext-link>.</license-p></license></permissions>"
+  },
+  "PMC4680616.1.xml": {
+    "work": "Morphological and functional changes in the vertebral column with increasing aquatic adaptation in crocodylomorphs",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4680616/",
+    "permissions_xml": "<permissions><copyright-statement/><copyright-year>2015</copyright-year><license xmlns:xlink=\"http://www.w3.org/1999/xlink\" license-type=\"open-access\" xlink:href=\"http://creativecommons.org/licenses/by/4.0/\"><ali:license_ref xmlns:ali=\"http://www.niso.org/schemas/ali/1.0/\" specific-use=\"textmining\" content-type=\"ccbylicense\">https://creativecommons.org/licenses/by/4.0/</ali:license_ref><license-p>© 2015 The Authors. Published by the Royal Society under the terms of the Creative Commons Attribution License <ext-link ext-link-type=\"uri\" xlink:href=\"http://creativecommons.org/licenses/by/4.0/\">http://creativecommons.org/licenses/by/4.0/</ext-link>, which permits unrestricted use, provided the original author and source are credited.</license-p></license></permissions>"
+  },
+  "PMC2639725.1.xml": {
+    "work": "Estimating Mass Properties of Dinosaurs Using Laser Imaging and 3D Computer Modelling",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2639725/",
+    "permissions_xml": "<permissions><copyright-statement>Bates et al.</copyright-statement><copyright-year>2009</copyright-year><license xmlns:xlink=\"http://www.w3.org/1999/xlink\" xlink:href=\"http://creativecommons.org/licenses/by/4.0/\"><ali:license_ref xmlns:ali=\"http://www.niso.org/schemas/ali/1.0/\" specific-use=\"textmining\" content-type=\"ccbylicense\">https://creativecommons.org/licenses/by/4.0/</ali:license_ref><license-p>This is an open-access article distributed under the terms of the Creative Commons Attribution License, which permits unrestricted use, distribution, and reproduction in any medium, provided the original author and source are properly credited.</license-p></license></permissions>"
+  },
+  "PMC3743800.1.xml": {
+    "work": "Inter-Vertebral Flexibility of the Ostrich Neck: Implications for Estimating Sauropod Neck Flexibility",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3743800/",
+    "permissions_xml": "<permissions><copyright-statement>© 2013 Cobley et al</copyright-statement><copyright-year>2013</copyright-year><copyright-holder>Cobley et al</copyright-holder><license xmlns:xlink=\"http://www.w3.org/1999/xlink\" xlink:href=\"http://creativecommons.org/licenses/by/4.0/\"><ali:license_ref xmlns:ali=\"http://www.niso.org/schemas/ali/1.0/\" specific-use=\"textmining\" content-type=\"ccbylicense\">https://creativecommons.org/licenses/by/4.0/</ali:license_ref><license-p>This is an open-access article distributed under the terms of the Creative Commons Attribution License, which permits unrestricted use, distribution, and reproduction in any medium, provided the original author and source are properly credited.</license-p></license></permissions>"
+  },
+  "Theropods.zip": {
+    "source": "https://doi.org/10.6084/m9.figshare.27283401.v2",
+    "rights": [
+      {
+        "rights": "Creative Commons Attribution 4.0 International",
+        "rightsUri": "https://creativecommons.org/licenses/by/4.0/legalcode",
+        "schemeUri": "https://spdx.org/licenses/",
+        "rightsIdentifier": "cc-by-4.0",
+        "rightsIdentifierScheme": "SPDX"
+      }
+    ]
+  }
+}

@@ -1,0 +1,5 @@
+Public research extract. Local paths removed. Portable cache. Changes and omitted inputs follow. Earlier manifests refer to the original review copy. For the standalone paper use ReviewKit.
+history/00_intake.md original cdfa56005e881928f24a2926e02fee8faeb1117e777a7d3e9d7d608489c42ab5
+history/freeze_v1/00_intake.md original cdfa56005e881928f24a2926e02fee8faeb1117e777a7d3e9d7d608489c42ab5
+reproduce.py original 9ddd68898af71b530979c9b6294cbb73c1ce3a04555a8b45e167a72d8ed1ae5d
+history\freeze_v1\LOCK.json updated for history\freeze_v1\00_intake.md only. See LOCK.original.json
